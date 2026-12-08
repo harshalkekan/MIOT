@@ -1,0 +1,18 @@
+int sw = 2;
+int led = 13;
+
+void setup() {
+  pinMode(sw, INPUT_PULLUP);
+  pinMode(led, OUTPUT);
+}
+
+void loop() {
+  int s = digitalRead(sw);
+
+  if (s == LOW) {
+    digitalWrite(led, HIGH);
+  }
+  else {
+    digitalWrite(led, LOW);
+  }
+}
